@@ -11,8 +11,8 @@ window.MENU = {
     { id: 'snacks', name: 'Snacks' }, { id: 'drinks', name: 'Drinks' }
   ],
   items: [
-    { id: 'br1', cat: 'breakfast', name: 'Breakfast plate', desc: 'Sample item.', price: 18000 },
-    { id: 'br2', cat: 'breakfast', name: 'Rolex', desc: 'Sample item.', price: 6000 },
+    { id: 'br1', cat: 'breakfast', name: 'Breakfast plate', desc: 'Sample item.', price: 18000, image: 'assets/img/5.jpg' },
+    { id: 'br2', cat: 'breakfast', name: 'Rolex', desc: 'Sample item.', price: 6000, image: 'assets/img/7.jpg' },
     { id: 'lc1', cat: 'local', name: 'Matoke with groundnut sauce', desc: 'Sample item.', price: 15000 },
     { id: 'lc2', cat: 'local', name: 'Posho and beans', desc: 'Sample item.', price: 10000 },
     { id: 'gr1', cat: 'grills', name: 'Beef muchomo', desc: 'Sample item. Flame-grilled skewers.', price: 20000, featured: true },
